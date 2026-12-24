@@ -1,0 +1,7 @@
+torch>=2.2
+numpy
+scipy
+scikit-learn
+matplotlib
+pydicom>=2.4
+pytest
