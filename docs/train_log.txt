@@ -1,0 +1,3 @@
+seed 0: best val AUC 0.895 (397s)
+seed 1: best val AUC 0.868 (375s)
+seed 2: best val AUC 0.887 (371s)
