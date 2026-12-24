@@ -1,0 +1,98 @@
+{
+  "n_test": 310,
+  "n_test_malignant": 64,
+  "seeds": [
+    "0",
+    "1",
+    "2"
+  ],
+  "cnn_auc_each_seed": [
+    0.913,
+    0.931,
+    0.935
+  ],
+  "temperature": 1.0,
+  "platt_a_b": [
+    0.91,
+    -1.117
+  ],
+  "baseline_size_density": {
+    "auc": 0.809,
+    "auc_95ci": [
+      0.744,
+      0.874
+    ],
+    "ece": 0.219,
+    "rule_out_at_100pct_val_sensitivity": {
+      "test_sensitivity": 0.984,
+      "benign_ruled_out": 0.065
+    },
+    "rule_out_at_95pct_val_sensitivity": {
+      "test_sensitivity": 0.891,
+      "benign_ruled_out": 0.402
+    },
+    "benign_below_lowest_cancer": 0.041
+  },
+  "cnn_3d_ensemble": {
+    "auc": 0.932,
+    "auc_95ci": [
+      0.901,
+      0.958
+    ],
+    "ece": 0.062,
+    "rule_out_at_100pct_val_sensitivity": {
+      "test_sensitivity": 1.0,
+      "benign_ruled_out": 0.386
+    },
+    "rule_out_at_95pct_val_sensitivity": {
+      "test_sensitivity": 1.0,
+      "benign_ruled_out": 0.504
+    },
+    "benign_below_lowest_cancer": 0.618
+  },
+  "cnn_ece_uncalibrated": 0.16,
+  "cnn_ece_temperature_scaled": 0.16,
+  "cnn_ece_platt": 0.062,
+  "malignancy_rate_by_score": {
+    "1": [
+      36,
+      0.0
+    ],
+    "2": [
+      37,
+      0.0
+    ],
+    "3": [
+      29,
+      0.0
+    ],
+    "4": [
+      34,
+      0.0
+    ],
+    "5": [
+      28,
+      0.07
+    ],
+    "6": [
+      17,
+      0.0
+    ],
+    "7": [
+      37,
+      0.11
+    ],
+    "8": [
+      35,
+      0.49
+    ],
+    "9": [
+      37,
+      0.65
+    ],
+    "10": [
+      20,
+      0.85
+    ]
+  }
+}
